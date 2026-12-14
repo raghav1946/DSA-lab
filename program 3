@@ -1,11 +1,4 @@
-/* Program 3: 3. Develop a menu driven Program in C for the following operations on STACK of Integers (Array 
-Implementation of Stack with maximum size MAX >15). 
-a. Push an Element on to Stack. 
-b. Pop an Element from Stack. 
-c. Demonstrate Overflow and Underflow situations on Stack. 
-d. Display the status of Stack at any given point of time. 
-e. Exit. 
-        Support structured program with appropriate functions for each of the above operations.  */
+
 
 #include <stdio.h>
 #define MAX 20
@@ -66,16 +59,7 @@ int main(void)
     }
 }
 
-/*
-PROGRAM 3 - ARRAY IMPLEMENTATION OF AN INTEGER STACK
-MAX = 20 (> 15). Push/pop: O(1). Display: O(n).
-Start each test with a fresh run. Inputs are entered in order.
-Choice 1 is followed by the integer to push.
-Menu: 1.Push  2.Pop  3.Display  4.Exit
-Outputs below omit repeated menus and input prompts.
-Choice 4 exits without printing a message.
-Use integer values within -32768..32767 for classic Turbo C.
-Non-numeric input exits with return code 1 without a message.
+
 
 TEST 1: EMPTY STACK AND UNDERFLOW
 Input sequence:
