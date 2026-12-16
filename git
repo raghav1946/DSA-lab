@@ -70,7 +70,7 @@ git log --oneline
 
 git show <commit C>
 git show --no-patch <commitC>
-git show -5 --format="%H%n%an%ad%n%s <commit C>
+git show -s --format="%H%n%an%ad%n%s <commit C>
 
 
 10th prg
