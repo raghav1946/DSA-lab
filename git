@@ -1,0 +1,91 @@
+mkdir git-lab
+cd git-lab
+git init
+echo "#git-lab" > README.md
+git status
+git add README.md
+git status
+git commit -m "initial commit"
+gir log
+
+// 2nd prg
+git branch
+git branch feature-branch
+git switch feature-bramch
+echo "feature work" > feature.txt
+git add feature.txt
+git commit -m "add feature"
+git swich master
+git merge feature-branch
+git log --oneline --all
+
+//3rd prg
+git switch -c feature-branch
+echo "new changes">> README.md
+git status
+git stash
+git switch master
+git switch feature-branch
+git stash apply
+git status
+
+4th prg
+
+git clone https://github.com/username/project.git
+cd project
+git remote -v
+
+5th prg
+git branch
+git fetch origin
+git switch master
+git rebase origin/master
+git log --oneline --graph --all
+
+6th prg
+
+git switch master
+git merge --no-ff feature-branch -m "merge feature-branch to master"
+git log --oneline --graph
+
+
+7th prg
+
+git tag v1.o
+git tag
+git show v1.0
+
+8th prg
+
+git switch -c fetature-branch
+echo "commit C" > file1.txt
+git add .
+git commit -m "commit C"  including d and e
+git log source-branch --oneline
+git switch master
+git cherry-pick ......^.......
+git log --oneline
+
+9th prg
+
+git show <commit C>
+git show --no-patch <commitC>
+git show -5 --format="%H%n%an%ad%n%s <commit C>
+
+
+10th prg
+
+git --author="vgd" --since="2025-01-01" --until="2025-12-31 23:59:59"
+git --author="vgd" --since="2025-01-01" --until="2025-12-31 23:59:59" --oneline
+
+11th prg
+
+git log -5
+git log -5 --oneline
+
+
+12th prg
+
+git revert <commit C>
+git status
+git log --oneline
