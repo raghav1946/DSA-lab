@@ -57,7 +57,7 @@ git show v1.0
 
 8th prg
 
-git switch -c fetature-branch
+git switch -c source-branch
 echo "commit C" > file1.txt
 git add .
 git commit -m "commit C"  including d and e
